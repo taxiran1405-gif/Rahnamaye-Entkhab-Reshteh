@@ -10,12 +10,12 @@
   },
   "THE": {
     "sha256": "e92f7d78b228e00453d1b82c064fa9042d4f8adccd9b31e157fcb9a0063af129",
-    "checked_at": "2026-12-24T18:53:41.496308+00:00",
+    "checked_at": "2026-12-25T06:21:28.192113+00:00",
     "content_type": "text/html; charset=utf-8"
   },
   "WEF": {
-    "sha256": "326b5388367f842775823673e219c36d365e3fa09b55bdd4916a278b8f72a50c",
-    "checked_at": "2026-12-21T15:41:44.656651+00:00",
+    "sha256": "5f44edea3f9cd2fe9fb603867335db96cc384b627cc996d6085b9292ea18f245",
+    "checked_at": "2026-12-25T06:21:28.192113+00:00",
     "content_type": "text/html;charset=UTF-8"
   },
   "BLS": {
